@@ -1,0 +1,98 @@
+[
+  {
+    "id": "wizytowka",
+    "name": "Strona wizytówka",
+    "pricePrefix": "od",
+    "price": "300 zł",
+    "budgetValue": "150-350",
+    "featured": false,
+    "description": "Idealna na start dla lokalnych usług i specjalistów potrzebujących profesjonalnej obecności w sieci.",
+    "features": [
+      "Responsywny układ (mobile + desktop)",
+      "Do 3 przejrzystych sekcji",
+      "Formularz kontaktowy",
+      "Podstawowa optymalizacja SEO"
+    ],
+    "subject": "Zapytanie: Strona wizytówka (od 300 zł)"
+  },
+  {
+    "id": "landing",
+    "name": "Landing page",
+    "pricePrefix": "od",
+    "price": "400 zł",
+    "budgetValue": "350-500",
+    "featured": false,
+    "description": "Skuteczna strona docelowa pod kampanię reklamową, nowy produkt lub konkretną usługę.",
+    "features": [
+      "Projekt nastawiony na konwersję",
+      "Sekcje oferty, korzyści i FAQ",
+      "Szybkie ładowanie i lekki kod",
+      "Integracja formularza zgłoszeń"
+    ],
+    "subject": "Zapytanie: Landing page (od 400 zł)"
+  },
+  {
+    "id": "portfolio",
+    "name": "Strona portfolio",
+    "pricePrefix": "od",
+    "price": "350 zł",
+    "budgetValue": "350-500",
+    "featured": false,
+    "description": "Estetyczna prezentacja Twoich prac, realizacji lub projektów z wygodnym podglądem.",
+    "features": [
+      "Galeria projektów z filtrowaniem",
+      "Okno szczegółowego podglądu",
+      "Sekcja o autorze i umiejętnościach",
+      "Łatwe dodawanie nowych prac"
+    ],
+    "subject": "Zapytanie: Strona portfolio (od 350 zł)"
+  },
+  {
+    "id": "firma",
+    "name": "Strona dla małej firmy",
+    "pricePrefix": "od",
+    "price": "500 zł",
+    "budgetValue": "500-1000",
+    "featured": true,
+    "description": "Kompletna witryna firmowa budująca zaufanie klientów i prezentująca pełną ofertę usług.",
+    "features": [
+      "Rozbudowana struktura sekcji/podstron",
+      "Indywidualne dopasowanie wizualne",
+      "Optymalizacja szybkości i WCAG",
+      "Pomoc w konfiguracji domeny i hostingu"
+    ],
+    "subject": "Zapytanie: Strona dla małej firmy (od 500 zł)"
+  },
+  {
+    "id": "modernizacja",
+    "name": "Modernizacja strony",
+    "pricePrefix": "od",
+    "price": "150 zł",
+    "budgetValue": "150-350",
+    "featured": false,
+    "description": "Odświeżenie istniejącej witryny, poprawa wyglądu na telefonach oraz przyspieszenie działania.",
+    "features": [
+      "Poprawa responsywności (RWD)",
+      "Odświeżenie typografii i kolorystyki",
+      "Naprawa błędów HTML/CSS/JS",
+      "Optymalizacja ładowania zasobów"
+    ],
+    "subject": "Zapytanie: Modernizacja istniejącej strony (od 150 zł)"
+  },
+  {
+    "id": "indywidualny",
+    "name": "Projekt indywidualny",
+    "pricePrefix": "",
+    "price": "Wycena indywidualna",
+    "budgetValue": "do-ustalenia",
+    "featured": false,
+    "description": "Niestandardowa strona lub aplikacja webowa z dedykowanymi funkcjami i własną logiką.",
+    "features": [
+      "Dedykowana architektura od zera",
+      "Niestandardowe interakcje JS / API",
+      "Pełna skalowalność i modularność",
+      "Wsparcie techniczne po wdrożeniu"
+    ],
+    "subject": "Zapytanie: Projekt indywidualny"
+  }
+]
