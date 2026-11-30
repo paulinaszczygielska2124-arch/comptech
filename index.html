@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>CompTech — Nowoczesne Strony Internetowe dla Firm i Freelancerów</title>
+  <meta name="description" content="Projektowanie i tworzenie szybkich, responsywnych stron internetowych, wizytówek, landing page oraz portfolio. Nowoczesny kod HTML5, CSS3 i JavaScript.">
+  <meta name="keywords" content="tworzenie stron internetowych, strony www dla firm, landing page, strona wizytówka, web developer freelancer, CompTech">
+  <meta name="author" content="CompTech">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://twojadomena.pl/">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="CompTech — Nowoczesne Strony Internetowe">
+  <meta property="og:description" content="Tworzę nowoczesne, szybkie i dopasowane do urządzeń mobilnych strony internetowe dla firm oraz klientów indywidualnych.">
+  <meta property="og:url" content="https://twojadomena.pl/">
+  <meta property="og:image" content="https://twojadomena.pl/assets/images/og-cover.svg">
+
+  <!-- Favicon & Manifest -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a0e17">
+
+  <!-- Google Fonts (Inter & JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Modular CSS -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/services.css">
+  <link rel="stylesheet" href="css/pricing.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Skip to main content link for WCAG accessibility -->
+  <a href="#main-content" class="skip-link">Przejdź do głównej treści</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-container">
+      <a href="#hero" class="brand-logo" aria-label="CompTech - Strona główna">
+        <span class="logo-bracket">&lt;</span>Comp<span class="logo-accent">Tech</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Główna nawigacja">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active" data-section="hero">Start</a></li>
+          <li><a href="#services" class="nav-link" data-section="services">Oferta</a></li>
+          <li><a href="#pricing" class="nav-link" data-section="pricing">Cennik</a></li>
+          <li><a href="#portfolio" class="nav-link" data-section="portfolio">Portfolio</a></li>
+          <li><a href="#useme" class="nav-link" data-section="useme">Useme</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">O mnie</a></li>
+          <li><a href="#contact" class="nav-link nav-cta" data-section="contact">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Przełącz motyw jasny lub ciemny" title="Zmień motyw">
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Otwórz menu nawigacji" aria-expanded="false" aria-controls="main-nav">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot"></span>
+            <span>Dostępny do nowych projektów</span>
+          </div>
+          <h1 class="hero-title">
+            Tworzę nowoczesne <span class="text-gradient">strony internetowe</span>, które pracują na Twój wizerunek
+          </h1>
+          <p class="hero-description">
+            Projektuję i wdrażam szybkie, responsywne oraz dopracowane technicznie witryny dla firm i klientów indywidualnych. Czysty kod, przemyślany design i pełna gotowość do działania na każdym urządzeniu.
+          </p>
+          <div class="hero-buttons">
+            <a href="#portfolio" class="btn btn-primary">
+              <span>Zobacz portfolio</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Skontaktuj się</a>
+          </div>
+          <div class="hero-tech-stack" aria-label="Wykorzystywane technologie">
+            <span class="tech-pill">HTML5</span>
+            <span class="tech-pill">CSS3</span>
+            <span class="tech-pill">JavaScript ES6+</span>
+            <span class="tech-pill">RWD / Mobile First</span>
+            <span class="tech-pill">Optymalizacja SEO</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="code-window" role="img" aria-label="Podgląd struktury nowoczesnego kodu strony internetowej">
+            <div class="code-window-header">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="code-filename">website.config.js</span>
+            </div>
+            <pre class="code-body"><code><span class="code-keyword">const</span> <span class="code-var">project</span> = {
+  <span class="code-prop">brand</span>: <span class="code-str">'CompTech'</span>,
+  <span class="code-prop">architecture</span>: <span class="code-str">'Clean & Modular'</span>,
+  <span class="code-prop">responsive</span>: <span class="code-bool">true</span>,
+  <span class="code-prop">performanceScore</span>: <span class="code-num">99</span>,
+  <span class="code-prop">features</span>: [
+    <span class="code-str">'Szybkie ładowanie'</span>,
+    <span class="code-str">'Dostępność WCAG'</span>,
+    <span class="code-str">'Bezpieczne wdrożenie'</span>
+  ]
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-padding" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Zakres działań</span>
+          <h2 class="section-title">Co oferuję?</h2>
+          <p class="section-subtitle">
+            Kompleksowe wykonanie stron internetowych dopasowanych do skali Twojej działalności i celów biznesowych.
+          </p>
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <!-- Service 1 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="service-title">Strony wizytówki</h3>
+            <p class="service-desc">
+              Przejrzyste, nowoczesne strony prezentujące Twoją działalność, ofertę oraz dane kontaktowe w profesjonalny sposób.
+            </p>
+            <ul class="service-scope">
+              <li>Nowoczesny układ sekcji (One-Page lub multi-page)</li>
+              <li>Pełne dopasowanie do smartfonów i tabletów</li>
+              <li>Integracja formularza kontaktowego i mapy</li>
+            </ul>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="service-title">Landing page</h3>
+            <p class="service-desc">
+              Strony docelowe zaprojektowane pod konkretną kampanię, produkt lub usługę, nastawione na maksymalną czytelność i konwersję.
+            </p>
+            <ul class="service-scope">
+              <li>Wyraźna struktura wezwań do działania (CTA)</li>
+              <li>Błyskawiczny czas ładowania strony</li>
+              <li>Sekcje korzyści, FAQ i formularz zgłoszeniowy</li>
+            </ul>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </div>
+            <h3 class="service-title">Strony portfolio</h3>
+            <p class="service-desc">
+              Estetyczne przestrzenie dla twórców, fotografów, specjalistów i freelancerów do prezentacji dotychczasowych realizacji.
+            </p>
+            <ul class="service-scope">
+              <li>Interaktywna galeria z filtrowaniem kategorii</li>
+              <li>Modale szczegółów każdego projektu</li>
+              <li>Łatwa rozbudowa o kolejne realizacje</li>
+            </ul>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+            </div>
+            <h3 class="service-title">Strony dla małych firm</h3>
+            <p class="service-desc">
+              Rozbudowane serwisy firmowe budujące zaufanie klientów, zawierające szczegółowy opis usług, podstrony oraz optymalizację SEO.
+            </p>
+            <ul class="service-scope">
+              <li>Wielostronicowa struktura nawigacji</li>
+              <li>Optymalizacja techniczna pod wyszukiwarki</li>
+              <li>Konfiguracja domeny, certyfikatu SSL i hostingu</li>
+            </ul>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="service-title">Indywidualne projekty</h3>
+            <p class="service-desc">
+              Dedykowane rozwiązania webowe pisane od podstaw bez ciężkich szablonów, z własną logiką JavaScript i niestandardowym UI.
+            </p>
+            <ul class="service-scope">
+              <li>Dedykowane komponenty i interakcje JS</li>
+              <li>Integracja z zewnętrznymi API i formularzami</li>
+              <li>Czysta, modularna architektura kodu</li>
+            </ul>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 2v6h-6"></path>
+                <path d="M3 12a9 9 0 0 1 15-6.7L21 8"></path>
+                <path d="M3 22v-6h6"></path>
+                <path d="M21 12a9 9 0 0 1-15 6.7L3 16"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Modernizacja istniejących stron</h3>
+            <p class="service-desc">
+              Odświeżenie wyglądu, poprawa responsywności, przyspieszenie ładowania oraz naprawa błędów na działających już witrynach.
+            </p>
+            <ul class="service-scope">
+              <li>Dostosowanie starej strony do urządzeń mobilnych</li>
+              <li>Optymalizacja grafik i szybkości działania</li>
+              <li>Poprawa błędów układu, stylów i formularzy</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section (Dynamic from data/services.json) -->
+    <section class="pricing-section section-padding" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Przejrzyste zasady</span>
+          <h2 class="section-title">Cennik usług</h2>
+          <p class="section-subtitle">
+            Orientacyjne stawki za realizację. Wybierz interesujący Cię wariant, aby automatycznie przejść do formularza z wybranym tematem.
+          </p>
+        </div>
+
+        <div class="pricing-grid" id="pricing-grid" aria-live="polite">
+          <!-- Karty cenowe ładowane dynamicznie z data/services.json -->
+          <div class="loading-placeholder">Ładowanie cennika...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section (Dynamic from data/projects.json) -->
+    <section class="portfolio-section section-padding" id="portfolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Przykładowe realizacje</span>
+          <h2 class="section-title">Portfolio</h2>
+          <p class="section-subtitle">
+            Prezentacja projektów demonstracyjnych ukazujących możliwości wizualne, responsywność oraz jakość wykonania kodu.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="portfolio-filters reveal" id="portfolio-filters" role="tablist" aria-label="Filtruj projekty według kategorii">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Wszystkie</button>
+          <button type="button" class="filter-btn" data-filter="wizytowka" role="tab" aria-selected="false">Wizytówki</button>
+          <button type="button" class="filter-btn" data-filter="landing" role="tab" aria-selected="false">Landing Page</button>
+          <button type="button" class="filter-btn" data-filter="firma" role="tab" aria-selected="false">Dla firm</button>
+          <button type="button" class="filter-btn" data-filter="aplikacja" role="tab" aria-selected="false">Projekty indywidualne</button>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="portfolio-grid" id="portfolio-grid" aria-live="polite">
+          <div class="loading-placeholder">Ładowanie projektów...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Useme Section -->
+    <section class="useme-section section-padding" id="useme">
+      <div class="container">
+        <div class="useme-card reveal">
+          <div class="useme-content">
+            <span class="section-tag">Bezpieczne rozliczenie</span>
+            <h2 class="useme-title">Współpraca przez platformę Useme</h2>
+            <p class="useme-text">
+              Możesz znaleźć mnie również na platformie Useme. To właśnie tam prowadzę swój profil freelancerski, prezentuję portfolio i poszukuję nowych możliwości współpracy. Dzięki Useme możemy również bezpiecznie realizować zlecenia.
+            </p>
+            <div class="useme-features">
+              <span class="useme-feature-item">✓ Bezpieczna płatność depozytowa</span>
+              <span class="useme-feature-item">✓ Faktura VAT dla Twojej firmy</span>
+              <span class="useme-feature-item">✓ Przejrzyste warunki zlecenia</span>
+            </div>
+          </div>
+          <div class="useme-action">
+            <a href="https://useme.com/pl/roles/contractor/707547/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-useme">
+              <span>Zobacz mój profil na Useme</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Process Section -->
+    <section class="about-section section-padding" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-info reveal">
+            <span class="section-tag">Jakość i podejście</span>
+            <h2 class="section-title">Jak pracuję nad Twoją stroną?</h2>
+            <p class="about-paragraph">
+              Stawiam na czysty, ręcznie pisany kod bez zbędnych kreatorów obciążających witrynę. Dzięki temu każda stworzona strona działa płynnie, ładuje się błyskawicznie i jest w pełni odporna na typowe problemy gotowych szablonów.
+            </p>
+            <p class="about-paragraph">
+              Każdy projekt traktuję indywidualnie — od analizy potrzeb, przez projekt układu, aż po testy na urządzeniach mobilnych i pomoc w uruchomieniu strony pod docelowym adresem.
+            </p>
+          </div>
+
+          <div class="process-steps reveal">
+            <div class="process-step">
+              <span class="step-number">01</span>
+              <div>
+                <h3 class="step-title">Analiza potrzeb i wycena</h3>
+                <p class="step-desc">Ustalamy cel strony, strukturę podstron oraz zakres funkcjonalny. Otrzymujesz jasną wycenę i termin realizacji.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <span class="step-number">02</span>
+              <div>
+                <h3 class="step-title">Projekt i kodowanie</h3>
+                <p class="step-desc">Tworzę responsywny interfejs oraz logikę JavaScript w oparciu o nowoczesne standardy sieciowe i estetykę marki.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <span class="step-number">03</span>
+              <div>
+                <h3 class="step-title">Testy, optymalizacja i publikacja</h3>
+                <p class="step-desc">Weryfikuję poprawność działania formularzy, szybkość ładowania, SEO oraz pomagam w umieszczeniu strony w sieci.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Rozpocznijmy współpracę</span>
+          <h2 class="section-title">Kontakt</h2>
+          <p class="section-subtitle">
+            Opisz krótko swój projekt lub wybierz usługę z cennika. Odpowiem ze szczegółami oraz propozycją realizacji.
+          </p>
+        </div>
+
+        <div class="contact-wrapper">
+          <aside class="contact-details reveal">
+            <div class="contact-info-card">
+              <h3>Informacje bezpośrednie</h3>
+              <p>Możesz skontaktować się poprzez formularz obok lub zlecić projekt bezpośrednio przez mój profil na Useme.</p>
+
+              <ul class="contact-meta-list">
+                <li>
+                  <span class="meta-label">Marka:</span>
+                  <span class="meta-value">CompTech — Web Development</span>
+                </li>
+                <li>
+                  <span class="meta-label">E-mail:</span>
+                  <a href="mailto:paulinaszczygielska2124@gmail.com" class="meta-value meta-link">paulinaszczygielska2124@gmail.com</a>
+                </li>
+                <li>
+                  <span class="meta-label">Platforma zleceń:</span>
+                  <a href="https://useme.com/pl/roles/contractor/707547/" target="_blank" rel="noopener noreferrer" class="meta-value meta-link">Profil Useme (#707547)</a>
+                </li>
+                <li>
+                  <span class="meta-label">Czas odpowiedzi:</span>
+                  <span class="meta-value">Zazwyczaj do 24 godzin</span>
+                </li>
+              </ul>
+            </div>
+          </aside>
+
+          <!-- Formspree Integrated Contact Form -->
+          <!-- WAŻNE: Zastąp YOUR_FORMSPREE_FORM_ID swoim identyfikatorem z https://formspree.io/ -->
+          <form
+            class="contact-form reveal"
+            id="contact-form"
+            action="https://formspree.io/f/YOUR_FORMSPREE_FORM_ID"
+            method="POST"
+            novalidate
+          >
+            <div class="form-row">
+              <div class="form-group">
+                <label for="client-name" class="form-label">Imię <span class="required" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="client-name"
+                  name="name"
+                  class="form-control"
+                  placeholder="Np. Jan Kowalski"
+                  required
+                  minlength="2"
+                  autocomplete="name"
+                >
+                <span class="error-message" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="client-email" class="form-label">Adres e-mail <span class="required" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="client-email"
+                  name="email"
+                  class="form-control"
+                  placeholder="np. jan@firma.pl"
+                  required
+                  autocomplete="email"
+                >
+                <span class="error-message" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="project-subject" class="form-label">Temat <span class="required" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="project-subject"
+                  name="subject"
+                  class="form-control"
+                  placeholder="Np. Wycena strony internetowej"
+                  required
+                  minlength="3"
+                >
+                <span class="error-message" id="error-subject" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="website-type" class="form-label">Rodzaj strony <span class="required" aria-hidden="true">*</span></label>
+                <select id="website-type" name="website_type" class="form-control" required>
+                  <option value="">-- Wybierz rodzaj strony --</option>
+                  <option value="wizytowka">Strona wizytówka (od 300 zł)</option>
+                  <option value="landing">Landing page (od 400 zł)</option>
+                  <option value="portfolio">Strona portfolio (od 350 zł)</option>
+                  <option value="firma">Strona dla małej firmy (od 500 zł)</option>
+                  <option value="modernizacja">Modernizacja istniejącej strony (od 150 zł)</option>
+                  <option value="indywidualny">Projekt indywidualny (wycena indywidualna)</option>
+                </select>
+                <span class="error-message" id="error-type" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="project-budget" class="form-label">Orientacyjny budżet <span class="required" aria-hidden="true">*</span></label>
+              <select id="project-budget" name="budget" class="form-control" required>
+                <option value="">-- Wybierz przedział budżetowy --</option>
+                <option value="150-350">150 zł – 350 zł</option>
+                <option value="350-500">350 zł – 500 zł</option>
+                <option value="500-1000">500 zł – 1000 zł</option>
+                <option value="1000+">Powyżej 1000 zł</option>
+                <option value="do-ustalenia">Do ustalenia po rozmowie</option>
+              </select>
+              <span class="error-message" id="error-budget" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="project-description" class="form-label">Opis projektu <span class="required" aria-hidden="true">*</span></label>
+              <textarea
+                id="project-description"
+                name="message"
+                rows="5"
+                class="form-control"
+                placeholder="Opisz krótko, czym się zajmujesz, jakie sekcje ma zawierać strona oraz czy posiadasz już teksty lub grafikę..."
+                required
+                minlength="15"
+              ></textarea>
+              <span class="error-message" id="error-description" aria-live="polite"></span>
+            </div>
+
+            <!-- Honeypot spam protection -->
+            <input type="text" name="_gotcha" class="hidden-honeypot" tabindex="-1" autocomplete="off">
+
+            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+              <span class="btn-text">Wyślij wiadomość</span>
+              <span class="btn-loader" aria-hidden="true"></span>
+            </button>
+
+            <!-- Form Status Feedback -->
+            <div class="form-feedback" id="form-feedback" role="alert" aria-live="assertive"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Preview Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Zamknij podgląd projektu">&times;</button>
+      <div class="modal-content" id="modal-content">
+        <!-- Wypełniane dynamicznie przez portfolio.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Wróć na górę strony" title="Na górę">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo">
+          <span class="logo-bracket">&lt;</span>Comp<span class="logo-accent">Tech</span><span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-tagline">Nowoczesne strony internetowe tworzone z dbałością o kod i detale.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#services">Oferta</a>
+        <a href="#pricing">Cennik</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="https://useme.com/pl/roles/contractor/707547/" target="_blank" rel="noopener noreferrer">Useme</a>
+        <a href="#contact">Kontakt</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> CompTech. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modular ES6 JavaScript -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
